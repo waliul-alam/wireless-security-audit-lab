@@ -23,7 +23,7 @@ sudo airmon-ng start wlan0
 I scanned the airwaves to identify target networks and connected clients (STATIONs).
 
 ```bash
-sudo airodump-ng wlan0mon
+sudo airodump-ng wlan0
 ```
 Target identified: Target_Network (WPA2-PSK) on Channel X with an active client.
 
